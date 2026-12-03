@@ -8,7 +8,8 @@ Open `index.html` in your browser. For the most reliable local experience, run `
 
 ## Website structure
 
-- `index.html` — home, interactive philosophical lenses, archive navigation, and five member cards
+- `index.html` — home, interactive maze and research framework, archive navigation, and five member cards
+- `consciousness.html` — six types of consciousness, related research questions, and creative studies
 - `micah.html`, `chloe.html`, `connor.html`, `kylie.html`, `sarah.html` — each author's Builds, Journals, Revision Trail
 - `builds.html` — searchable/filterable archive of original Build texts
 - `journals.html` — personal journal directory and space for team reflections
