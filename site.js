@@ -112,6 +112,11 @@ const PERSONNEL_ARTWORK = {
     caption: 'Micah’s Narration Image'
   },
   chloe: CONSCIOUSNESS.find(type => type.id === 'phenomenality').art,
+  connor: {
+    file: 'consciousness-firefly-gemini.png', width: 1408, height: 768,
+    alt: 'A luminous seated figure projects a beam toward a landscape, with symbols of thought surrounding the figure.',
+    caption: 'Connor’s Consciousness Image'
+  },
   kylie: CONSCIOUSNESS.find(type => type.id === 'reflexivity').art,
   sarah: {
     file: 'sarah-deliberation.png', width: 1402, height: 1122,
